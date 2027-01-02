@@ -38,4 +38,4 @@ A case study on how a bike share company could turn casual riders into annual me
 
 To run it, download the two files from Divvy, save them in `data/` and knit the `.Rmd`.
 
-Capstone project of the Google Data Analytics certificate. I used Claude, an AI assistant, to help review and restructure this analysis.
+Capstone project of the Google Data Analytics certificate.
